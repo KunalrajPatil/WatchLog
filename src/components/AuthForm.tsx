@@ -3,7 +3,8 @@
 import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowRight, Clapperboard, Loader2, Sparkles } from "lucide-react";
+import { ArrowRight, Loader2, Sparkles } from "lucide-react";
+import { WatchLogLogo } from "./WatchLogLogo";
 
 const DEMO_ACCOUNTS = [
   { name: "Maya Chen", email: "maya@watchlog.demo", note: "Sci-fi & Severance logs" },
@@ -81,9 +82,10 @@ export function AuthForm({ mode }: { mode: "login" | "register" }) {
       <div className="w-full max-w-md space-y-6 animate-fade-in-up">
         <div className="text-center space-y-3">
           <Link href="/" className="inline-flex items-center gap-2.5 group">
-            <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#E5A93C]/35 bg-[#E5A93C]/12 text-[#E5A93C]">
-              <Clapperboard className="h-5 w-5" />
-            </span>
+            <WatchLogLogo
+              size={48}
+              className="transition-transform duration-300 group-hover:scale-105"
+            />
           </Link>
           <h1 className="font-serif text-4xl tracking-tight text-[#F3F1EA]">
             {mode === "login" ? "Welcome back to the reel" : "Claim your screening seat"}

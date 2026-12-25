@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./public/logo.svg" alt="WatchLog Film Reel Logo" width="76" height="76" />
+</p>
+
 # WatchLog — Private Cinema Diary & Friend Clubs
 
 A deploy-ready, cinema-styled movie and TV series diary built with **Next.js (App Router, TypeScript)**, **Tailwind CSS v4**, **Drizzle ORM**, **libSQL / Turso**, and live **TMDB API** search.

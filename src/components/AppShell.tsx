@@ -4,7 +4,6 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import {
   Bookmark,
-  Clapperboard,
   Compass,
   LogIn,
   LogOut,
@@ -14,6 +13,7 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { AvatarBadge } from "./Badges";
+import { WatchLogLogo } from "./WatchLogLogo";
 import type { PublicUser } from "@/lib/auth";
 
 const NAV_ITEMS = [
@@ -49,9 +49,10 @@ export function AppShell({
             href="/"
             className="group flex items-center gap-2.5 text-[#F3F1EA] shrink-0"
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#E5A93C]/35 bg-[#E5A93C]/12 text-[#E5A93C] shadow-inner transition group-hover:bg-[#E5A93C]/20">
-              <Clapperboard className="h-4.5 w-4.5" />
-            </span>
+            <WatchLogLogo
+              size={36}
+              className="transition-transform duration-300 group-hover:scale-105"
+            />
             <div className="flex flex-col leading-none">
               <span className="font-serif text-xl tracking-wide text-[#F3F1EA]">
                 WatchLog
